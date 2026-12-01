@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "type": "build",
+  "buildId": "test-2026.12.01-2",
+  "minecraft": {
+    "version": "1.21.1",
+    "versionJsonUrl": "https://piston-meta.mojang.com/v1/packages/dfd8a7b2515a97eeea2c32af7645bc7794911eec/1.21.1.json",
+    "versionJsonSha1": "dfd8a7b2515a97eeea2c32af7645bc7794911eec"
+  },
+  "loader": {
+    "type": "neoforge",
+    "version": "21.1.248",
+    "installer": {
+      "urls": [
+        "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.248/neoforge-21.1.248-installer.jar"
+      ],
+      "size": 6972104,
+      "sha256": "68eeab77059ba53df1812f1afa5bf530ab2566a3cdcd5f924aa6e71be42e410c"
+    }
+  },
+  "java": {
+    "major": 21,
+    "runtime": {
+      "component": "java-runtime-delta",
+      "manifestUrl": "https://piston-meta.mojang.com/v1/packages/cb4394a27089d19f65d5baa6cf0482c27c3c7865/manifest.json",
+      "manifestSha1": "cb4394a27089d19f65d5baa6cf0482c27c3c7865"
+    }
+  },
+  "auth": {
+    "authlibInjector": {
+      "urls": [
+        "https://github.com/yushijinhun/authlib-injector/releases/download/v1.2.8/authlib-injector-1.2.8.jar"
+      ],
+      "size": 349681,
+      "sha256": "9c7f4343e6c82034958ffb48c14a2cb0c85928be7283103ce17da00c6d5a7b10"
+    },
+    "yggdrasil": "ely.by"
+  },
+  "memory": {
+    "minMb": 4096,
+    "recommendedMb": 6144
+  },
+  "jvmFlags": [
+    "-XX:+UseG1GC",
+    "-XX:MaxGCPauseMillis=50"
+  ],
+  "files": [
+    {
+      "path": "config/tacz-common.toml",
+      "class": "strict",
+      "size": 53,
+      "sha256": "adfdff959ff413d582c56493fd3a83d1f01574ea15c2407e180a3b0a31e4e028",
+      "urls": [
+        "https://krami14.github.io/HryakPolit/objects/ad/adfdff959ff413d582c56493fd3a83d1f01574ea15c2407e180a3b0a31e4e028"
+      ]
+    },
+    {
+      "path": "defaultconfigs/example-server.toml",
+      "class": "strict",
+      "size": 18,
+      "sha256": "45784a910ffbc8f35c29f22c60a2c48121db2167228411606e5a0e94e6fcd235",
+      "urls": [
+        "https://krami14.github.io/HryakPolit/objects/45/45784a910ffbc8f35c29f22c60a2c48121db2167228411606e5a0e94e6fcd235"
+      ]
+    },
+    {
+      "path": "mods/appleskin-neoforge-mc1.21-3.0.9.jar",
+      "class": "strict",
+      "size": 75804,
+      "sha256": "38b48dd6231341c9f964ce6e42c57ec866c6cc8f72bec938390a59bafb3922df",
+      "urls": [
+        "https://cdn.modrinth.com/data/EsAfCjCV/versions/uAKA6Laj/appleskin-neoforge-mc1.21-3.0.9.jar"
+      ]
+    },
+    {
+      "path": "options.txt",
+      "class": "seed",
+      "size": 11,
+      "sha256": "077bebe5394bcfe29d87997dc62be8cb4183c7a08de159acb423fb39cf4fb75f",
+      "urls": [
+        "https://krami14.github.io/HryakPolit/objects/07/077bebe5394bcfe29d87997dc62be8cb4183c7a08de159acb423fb39cf4fb75f"
+      ]
+    }
+  ],
+  "strictDirs": [
+    "mods",
+    "coremods",
+    "defaultconfigs",
+    "tacz"
+  ],
+  "generated": [
+    ".mixin.out/**",
+    "logs/**",
+    "crash-reports/**",
+    "config/**/*.bak",
+    "tacz/.export-state.json"
+  ],
+  "userDirs": [
+    "saves",
+    "screenshots",
+    "resourcepacks",
+    "shaderpacks",
+    "server-resource-packs",
+    "xaero",
+    "XaeroWaypoints*",
+    "downloads"
+  ]
+}
