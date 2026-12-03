@@ -2,14 +2,14 @@
   "schema": 1,
   "type": "channel",
   "channel": "test",
-  "seq": 2,
-  "issuedAt": "2026-12-01T07:48:27.0062308+00:00",
-  "expiresAt": "2026-12-15T07:48:27.0062308+00:00",
+  "seq": 3,
+  "issuedAt": "2026-12-03T16:00:33.541456+00:00",
+  "expiresAt": "2026-12-17T16:00:33.541456+00:00",
   "build": {
-    "id": "test-2026.12.01-2",
-    "manifest": "builds/test-2026.12.01-2/manifest.json",
-    "sha256": "2ee6935670a2494ee8e074bb3f829b0f453bd87f4ab062c24272be9d67921664",
-    "size": 3095
+    "id": "2026.12.03-1",
+    "manifest": "builds/2026.12.03-1/manifest.json",
+    "sha256": "6cffe70cca3a539b19b25ff1927cbd5248e4c9713ce123afe3290aadf8f6a7da",
+    "size": 4420
   },
   "update": {
     "mandatory": true,

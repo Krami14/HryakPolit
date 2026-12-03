@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "type": "channel",
+  "channel": "prod",
+  "seq": 1,
+  "issuedAt": "2026-12-03T16:00:32.9431497+00:00",
+  "expiresAt": "2026-12-17T16:00:32.9431497+00:00",
+  "build": {
+    "id": "2026.12.03-1",
+    "manifest": "builds/2026.12.03-1/manifest.json",
+    "sha256": "6cffe70cca3a539b19b25ff1927cbd5248e4c9713ce123afe3290aadf8f6a7da",
+    "size": 4420
+  },
+  "update": {
+    "mandatory": true,
+    "allowPostpone": false
+  },
+  "minLauncherVersion": "0.1.0",
+  "server": {
+    "host": "hryakpolit.play-mc.fun",
+    "port": 25565
+  }
+}
