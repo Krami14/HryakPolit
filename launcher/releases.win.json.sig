@@ -1,4 +1,4 @@
 {
   "keyId": "launcher-2026",
-  "sig": "2wQGZQuKH3OsF/C/yQt6xiTo/zaLihGe9fd0qdxkuq7TKqXZ2yZVRljpYw1LM26a2FLXarYC1UI0xKa1S0+ACg=="
+  "sig": "qIYB4vm3qHZT/tb0rBA/4dEDsGXWv6JfZORvrKniPEZ4uhIOZPJIHDxO7aGkvysxyAENOSk3bBW19FBVJk3BBw=="
 }
